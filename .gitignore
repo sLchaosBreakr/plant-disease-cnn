@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Veri seti (büyük dosyalar GitHub'a yüklenmez)
+data/
+*.zip
+plantdisease/
+PlantVillage/
+split/
+
+# Model dosyaları (büyük olabilir, opsiyonel)
+*.keras
+*.h5
+*.tflite
+*.pb
+
+# Kaggle credentials
+kaggle.json
+
+# macOS
+.DS_Store
+
+# Outputs
+*.log
+runs/
